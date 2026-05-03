@@ -1,0 +1,44 @@
+# Dependencies
+# Ignore the node_modules directory, which contains all of your project's dependencies.
+# These are installed by package managers like npm or yarn and can be very large.
+/node_modules/
+
+# Logs
+# Ignore log files that are generated during development or in production.
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+# These files can be generated at runtime and are usually specific to a machine.
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Build & distribution output
+# Ignore compiled files and build output directories.
+/build
+/dist
+
+# Coverage directory
+# Code coverage tools generate reports that shouldn't be in source control.
+coverage/
+.nyc_output/
+
+# Environment variables
+# Ignore all .env files which contain sensitive information like API keys.
+# It's a best practice to commit a .env.example file to show what variables are needed.
+.env*
+!.env.example
+
+# IDE & Editor configuration
+# Ignore editor-specific configuration files.
+.idea/
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
